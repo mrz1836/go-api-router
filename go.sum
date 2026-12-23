@@ -18,8 +18,8 @@ github.com/julienschmidt/httprouter v1.3.0 h1:U0609e9tgbseu3rBINet9P48AI/D3oJs4d
 github.com/julienschmidt/httprouter v1.3.0/go.mod h1:JR6WtHb+2LUe8TCKY3cZOxFyyO8IZAc4RVcycCCAKdM=
 github.com/matryer/respond v1.0.1 h1:RSG07jdn32pH46t4UO1TnpnKlR/ayIpEa4aiK2f9k1U=
 github.com/matryer/respond v1.0.1/go.mod h1:XHpqRsK4LZQgk6twGA/CrtxNBaayoYiKUqj0Mjkj3Hg=
-github.com/mrz1836/go-logger v1.0.7 h1:PgXDymiAcUbJW8NGlilW71fCgMykZ4qBmJ0Sxn4yWqA=
-github.com/mrz1836/go-logger v1.0.7/go.mod h1:DOxv9KK+y+waTh8Oo02Uubxj25QTXTXiZ6+0NxbVL34=
+github.com/mrz1836/go-logger v1.0.8 h1:Fz9kAIe1Z4+ee0tFLAM2TWLp98cLOoN1iJUD56P4dN4=
+github.com/mrz1836/go-logger v1.0.8/go.mod h1:DOxv9KK+y+waTh8Oo02Uubxj25QTXTXiZ6+0NxbVL34=
 github.com/mrz1836/go-parameters v1.0.10 h1:yglDf2tF7qx9MUTHNsv8Rhs5CGVOaq/hrMe8zIvz9fk=
 github.com/mrz1836/go-parameters v1.0.10/go.mod h1:v5NUacj1X9TCz/nZCkZ9TznJo80ecfZHEQDjoTb1Q3o=
 github.com/newrelic/go-agent/v3 v3.46.0 h1:wCGK9M6f04H5VSMi/FASHnY8+udo8NZDGQPFoDndBoc=
