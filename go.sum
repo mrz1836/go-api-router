@@ -22,8 +22,8 @@ github.com/mrz1836/go-logger v1.0.8 h1:Fz9kAIe1Z4+ee0tFLAM2TWLp98cLOoN1iJUD56P4d
 github.com/mrz1836/go-logger v1.0.8/go.mod h1:DOxv9KK+y+waTh8Oo02Uubxj25QTXTXiZ6+0NxbVL34=
 github.com/mrz1836/go-parameters v1.0.10 h1:yglDf2tF7qx9MUTHNsv8Rhs5CGVOaq/hrMe8zIvz9fk=
 github.com/mrz1836/go-parameters v1.0.10/go.mod h1:v5NUacj1X9TCz/nZCkZ9TznJo80ecfZHEQDjoTb1Q3o=
-github.com/newrelic/go-agent/v3 v3.46.0 h1:wCGK9M6f04H5VSMi/FASHnY8+udo8NZDGQPFoDndBoc=
-github.com/newrelic/go-agent/v3 v3.46.0/go.mod h1:IJ+4fk/lr7FksD8pNeV/pJIEEALWdVOHnzuvhhpdYxc=
+github.com/newrelic/go-agent/v3 v3.47.0 h1:aRjYMy3yeo1mOurqpzW293FjyT03q7okTfQ2XRI7YOM=
+github.com/newrelic/go-agent/v3 v3.47.0/go.mod h1:HkN+Rv/Uu1qrt/yr7+yPGf7R/vANhDUQ35DALtYnyVg=
 github.com/newrelic/go-agent/v3/integrations/nrhttprouter v1.1.5 h1:6EIg2dgBc1hMGN9NhhwCyVoy6yG3lprMDTFR1b4t/AY=
 github.com/newrelic/go-agent/v3/integrations/nrhttprouter v1.1.5/go.mod h1:+DF0n8/aH4HyUwv9hOWf/v4Fg89M1pGI76IC5c75t8M=
 github.com/nsf/jsondiff v0.0.0-20260207060731-8e8d90c4c0ac h1:4YV96Dzy2csSnhzl14/Qk5YsSrKAQusGsIADDn/4/g8=
